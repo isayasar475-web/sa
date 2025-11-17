@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Çağdaş Erkek Kuaförü | Online Randevu</title><style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        margin: 0;
+        padding: 0;
+    }
+    .header {
+        background: #1a1a1a;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+    .logo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        display: block;
+        margin: 15px auto;
+        object-fit: cover;
+    }
+    .container {
+        width: 95%;
+        max-width: 480px;
+        margin: 25px auto;
+        background: #fff;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    label {
+        font-weight: bold;
+        margin-top: 10px;
+        display: block;
+    }
+    select, input {
+        width: 100%;
+        padding: 12px;
+        margin-top: 5px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+    }
+    button {
+        width: 100%;
+        padding: 15px;
+        background: #0081ff;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        margin-top: 25px;
+        font-size: 17px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #006ad1;
+    }
+    .price-box {
+        background: #e9eef5;
+        padding: 15px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+    .price-box h3 {
+        margin: 0 0 10px;
+        text-align: center;
+    }
+    .price-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid #d3d3d3;
+    }
+    .price-item:last-child {
+        border-bottom: none;
+    }
+</style></head>
+<body><div class="header">
+    Çağdaş Erkek Kuaförü
+</div><!-- LOGO (Buraya kendi fotoğrafını koyacaksın) --><img src="FOTO_URLSI_BURAYA" class="logo" alt="Kuaför Logo"><div class="container">
+    <div class="price-box">
+        <h3>Fiyat Listesi</h3><div class="price-item"><span>Saç Kesimi</span><span>150 TL</span></div>
+    <div class="price-item"><span>Sakal Tıraşı</span><span>100 TL</span></div>
+    <div class="price-item"><span>Saç + Sakal</span><span>200 TL</span></div>
+    <div class="price-item"><span>Fön / Şekillendirme</span><span>80 TL</span></div>
+    <div class="price-item"><span>Bakım Paketi</span><span>250 TL</span></div>
+</div>
+
+<h2 style="text-align:center; color:#333;">Online Randevu</h2>
+
+<label>Ad Soyad</label>
+<input type="text" id="name" placeholder="Adınızı girin">
+
+<label>Hizmet Seçiniz</label>
+<select id="service">
+    <option>Saç Kesimi</option>
+    <option>Sakal Tıraşı</option>
+    <option>Saç + Sakal</option>
+    <option>Fön / Şekillendirme</option>
+    <option>Bakım Paketi</option>
+</select>
+
+<label>Tarih</label>
+<input type="date" id="date">
+
+<label>Saat</label>
+<input type="time" id="time">
+
+<button onclick="sendWA()">Randevu Oluştur</button>
+
+</div><script>
+function sendWA() {
+    let name = document.getElementById("name").value;
+    let service = document.getElementById("service").value;
+    let date = document.getElementById("date").value;
+    let time = document.getElementById("time").value;
+
+    let msg =
+        "*ÇAĞDAŞ ERKEK KUAFÖRÜ – Yeni Randevu*%0A%0A" +
+        "👤 Ad Soyad: " + name + "%0A" +
+        "✂️ Hizmet: " + service + "%0A" +
+        "📅 Tarih: " + date + "%0A" +
+        "⏰ Saat: " + time;
+
+    let phone = "905357917650";
+
+    window.open("https://wa.me/" + phone + "?text=" + msg, "_blank");
+}
+</script></body>
+</html>
